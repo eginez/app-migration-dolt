@@ -1,0 +1,10 @@
+# Rust build artifacts
+/target
+
+# DoltLite / SQLite database and lock files
+*.db
+*.db-*
+.*.db-lock
+
+# macOS
+.DS_Store
